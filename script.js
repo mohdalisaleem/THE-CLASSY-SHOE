@@ -1,7 +1,7 @@
 // THE CLASSY SHOE — product catalogue and shopping bag
 // Before launch, replace this with the store's WhatsApp number in international format,
 // e.g. 919876543210 (digits only, no + sign or spaces).
-const STORE_WHATSAPP_NUMBER = "REPLACE_WITH_WHATSAPP_NUMBER";
+const STORE_WHATSAPP_NUMBER = "917309947688";
 
 const products = [
   {id:1,name:"Asian Green & White Casual Sneakers",category:"Sneakers",price:720,colour:"Dark Green, White & Brown",sizes:[6,7,8,9],image:"images/product-1/1.webp",images:["images/product-1/1.webp","images/product-1/2.webp","images/product-1/3.webp"],description:"Bring a fresh touch to your everyday rotation with Asian's green, white and brown casual sneakers. A colour-blocked upper, lace-up front and chunky-style sole create a modern look for college days, casual outings and daily wear.",features:["Green, white and brown colour-blocked design","Lace-up closure","Chunky-style sole","Round-toe silhouette","Easy to pair with jeans and joggers"]},
